@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gradpassion AI for Research Black Friday Special</title>
+  <meta name="description" content="ของขวัญสำหรับการเรียนรู้ เพื่อให้งานวิจัยเดินหน้าอย่างเป็นระบบ — 26–30 พฤศจิกายน 2569 เท่านั้น">
+  <meta name="theme-color" content="#08080f">
+  <link rel="canonical" href="https://gradpassion-blackfriday.vercel.app/">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:site_name" content="Gradpassion">
+  <meta property="og:title" content="🎁 Gradpassion AI for Research Black Friday Special">
+  <meta property="og:description" content="ของขวัญสำหรับการเรียนรู้ เพื่อให้งานวิจัยเดินหน้าอย่างเป็นระบบ — 26–30 พฤศจิกายน 2569 เท่านั้น">
+  <meta property="og:url" content="https://gradpassion-blackfriday.vercel.app/">
+  <meta property="og:image" content="https://gradpassion-blackfriday.vercel.app/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="โลโก้ Gradpassion และข้อความ Black Friday Special 26–30 พฤศจิกายน 2569 เท่านั้น">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="🎁 Gradpassion AI for Research Black Friday Special">
+  <meta name="twitter:description" content="ของขวัญสำหรับการเรียนรู้ เพื่อให้งานวิจัยเดินหน้าอย่างเป็นระบบ — 26–30 พฤศจิกายน 2569 เท่านั้น">
+  <meta name="twitter:image" content="https://gradpassion-blackfriday.vercel.app/assets/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #08080f;
+      --bg-elev: #101018;
+      --card: #15151f;
+      --line: rgba(253, 255, 80, .14);
+      --line-strong: rgba(253, 255, 80, .32);
+      --yellow: #fdff50;
+      --blue: #0028ff;
+      --blue-soft: #3d5cff;
+      --text: #f6f6f1;
+      --muted: #b8b8c6;
+      --line-green: #06c755;
+      --line-green-hover: #05b34c;
+      --radius: 20px;
+      --shadow: 0 18px 40px rgba(0, 0, 0, .35);
+      --max: 1120px;
+      --sticky-h: 72px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Sarabun, "Noto Sans Thai", Tahoma, sans-serif;
+      background:
+        radial-gradient(900px 500px at 10% -10%, rgba(0, 40, 255, .28), transparent 60%),
+        radial-gradient(700px 400px at 100% 0%, rgba(253, 255, 80, .08), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding-bottom: calc(var(--sticky-h) + 20px);
+    }
+    img { max-width: 100%; height: auto; }
+    a { color: var(--yellow); }
+    a:hover { color: #fff; }
+    h1, h2, h3, .brand, .price, .date-pill, .btn, .nav, .kicker {
+      font-family: Prompt, Sarabun, sans-serif;
+    }
+    .skip {
+      position: absolute; left: -999px; top: 0; background: var(--yellow); color: #111; padding: 8px 12px;
+    }
+    .skip:focus { left: 8px; top: 8px; z-index: 100; }
+    .wrap { width: min(var(--max), calc(100% - 32px)); margin-inline: auto; }
+    header.top {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 0 8px; gap: 12px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text);
+    }
+    .brand img { width: 52px; height: 52px; display: block; }
+    .brand span { font-weight: 600; letter-spacing: .02em; font-size: 1.05rem; }
+    .nav { display: flex; gap: 8px; flex-wrap: wrap; }
+    .nav a {
+      color: var(--muted); text-decoration: none; font-size: .9rem; font-weight: 500;
+      padding: 6px 10px; border-radius: 999px;
+    }
+    .nav a:hover { color: var(--text); background: rgba(255,255,255,.06); }
+    #ended {
+      display: none;
+      margin: 8px auto 0;
+      width: min(var(--max), calc(100% - 32px));
+      background: #2a2410;
+      border: 1px solid rgba(253,255,80,.4);
+      color: var(--yellow);
+      text-align: center;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-family: Prompt, Sarabun, sans-serif;
+      font-weight: 500;
+    }
+    #ended.show { display: block; }
+    .hero { text-align: center; padding: 28px 0 12px; }
+    .hero-logo { width: 132px; height: 132px; margin: 0 auto 18px; display: block; }
+    .kicker {
+      color: var(--yellow); font-weight: 500; letter-spacing: .04em;
+      font-size: .95rem; margin: 0 0 8px;
+    }
+    h1 {
+      font-size: clamp(1.45rem, 5vw, 2.35rem);
+      line-height: 1.3; margin: 0 0 12px; font-weight: 700;
+    }
+    .subtitle {
+      font-size: clamp(1.05rem, 2.6vw, 1.25rem);
+      color: #e6e6ee; margin: 0 auto 18px; max-width: 36rem;
+    }
+    .date-pill {
+      display: inline-block;
+      background: var(--blue);
+      color: var(--yellow);
+      border-radius: 999px;
+      padding: 8px 18px;
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 22px;
+    }
+    .hero-actions { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      text-decoration: none; border: 0; cursor: pointer;
+      border-radius: 999px; padding: 12px 20px; font-weight: 600; font-size: 1rem;
+    }
+    .btn-line { background: var(--line-green); color: #04150a; }
+    .btn-line:hover { background: var(--line-green-hover); color: #04150a; }
+    .btn-ghost {
+      background: transparent; color: var(--text);
+      border: 1px solid var(--line-strong);
+    }
+    .btn-ghost:hover { background: rgba(253,255,80,.08); color: var(--yellow); }
+    .intro { max-width: 42rem; margin: 28px auto 8px; color: #d8d8e3; font-size: 1.05rem; }
+    .intro p { margin: 0 0 1em; }
+    .offers { display: grid; gap: 20px; margin: 28px 0 8px; }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,.03), transparent 40%), var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px 22px 22px;
+      box-shadow: var(--shadow);
+    }
+    .card.offer { position: relative; overflow: hidden; }
+    .card.offer::before {
+      content: ""; position: absolute; inset: 0 auto 0 0; width: 5px;
+      background: var(--accent, var(--yellow));
+    }
+    .offer-1 { --accent: var(--blue-soft); }
+    .offer-2 { --accent: var(--yellow); }
+    .offer-3 { --accent: #9aa4ff; }
+    .card h2 {
+      margin: 0 0 8px; font-size: clamp(1.15rem, 3.2vw, 1.45rem); line-height: 1.4;
+    }
+    .lead { color: var(--muted); margin: 0 0 14px; }
+    .body-copy { margin: 0 0 12px; }
+    .learn, .os-list, .course-list, .facts, .gifts, .price-table {
+      list-style: none; padding: 0; margin: 0 0 16px;
+    }
+    .learn li, .os-list li, .course-list li, .gifts li, .facts li, .price-table li {
+      position: relative; padding: 6px 0 6px 0;
+    }
+    .label { font-weight: 600; margin: 16px 0 8px; font-family: Prompt, Sarabun, sans-serif; }
+    .facts li, .gifts li { padding-left: 2px; }
+    .price-block {
+      background: rgba(0, 40, 255, .18);
+      border: 1px solid rgba(253, 255, 80, .2);
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin: 8px 0 14px;
+    }
+    .price {
+      font-size: 1.35rem; font-weight: 700; color: var(--yellow); margin: 0;
+    }
+    .price s, .price del, s, del {
+      color: var(--muted); font-weight: 500; text-decoration: line-through;
+    }
+    .price-table li {
+      display: flex; justify-content: space-between; gap: 12px;
+      border-bottom: 1px solid rgba(255,255,255,.06);
+      padding: 8px 0; font-weight: 500;
+    }
+    .price-table li span:last-child { color: var(--yellow); font-family: Prompt, Sarabun, sans-serif; font-weight: 600; }
+    .picker {
+      margin-top: 8px; padding: 16px;
+      background: var(--bg-elev);
+      border: 1px dashed var(--line-strong);
+      border-radius: 16px;
+    }
+    .picker h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .picker-help { margin: 0 0 12px; color: var(--muted); font-size: .95rem; }
+    .os-options { display: grid; gap: 8px; }
+    .os-options label {
+      display: flex; align-items: flex-start; gap: 10px;
+      padding: 10px 12px; border-radius: 12px;
+      background: rgba(255,255,255,.03);
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .os-options label:hover, .os-options label:has(input:checked) {
+      border-color: var(--line-strong);
+      background: rgba(253,255,80,.06);
+    }
+    .os-options input { margin-top: 5px; accent-color: var(--yellow); width: 18px; height: 18px; flex: none; }
+    #picker-result {
+      margin: 14px 0 0; padding: 12px 14px; border-radius: 12px;
+      background: rgba(0, 40, 255, .22);
+      border: 1px solid rgba(253,255,80,.25);
+      font-family: Prompt, Sarabun, sans-serif;
+      font-weight: 600;
+      min-height: 3em;
+    }
+    .cta-panel {
+      margin: 32px 0 16px;
+      text-align: center;
+      background: linear-gradient(180deg, rgba(0,40,255,.22), rgba(8,8,15,.2));
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      padding: 28px 20px;
+    }
+    .cta-panel h2 { margin: 0 0 8px; font-size: 1.35rem; }
+    .cta-panel p { margin: 0 0 8px; color: #e4e4ee; }
+    .keyword {
+      display: inline-block; background: #000; color: var(--yellow);
+      border: 1px solid var(--line-strong); border-radius: 8px;
+      padding: 2px 8px; font-family: Prompt, ui-monospace, monospace; font-weight: 600;
+    }
+    .cta-row { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 16px 0 8px; }
+    .fb-link { display: inline-block; margin-top: 10px; color: var(--muted); font-size: .95rem; }
+    footer.site {
+      margin: 28px 0 16px; text-align: center; color: var(--muted); font-size: .9rem;
+    }
+    footer.site img { width: 44px; height: 44px; margin: 0 auto 8px; display: block; }
+    .sticky {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+      background: rgba(8, 8, 15, .92);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--line);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      display: flex; justify-content: center; align-items: center; gap: 10px;
+    }
+    .sticky .btn { min-height: 44px; }
+    .copy-msg { font-size: .85rem; color: var(--yellow); min-height: 1.2em; margin: 6px 0 0; }
+    @media (min-width: 860px) {
+      .hero-logo { width: 164px; height: 164px; }
+      .offers { grid-template-columns: 1fr; }
+      .card { padding: 28px 28px 24px; }
+      .os-options { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <div id="ended" role="status">โปรโมชั่นสิ้นสุดแล้ว</div>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="#top">
+        <img src="assets/gradpassion-logo.png" width="52" height="52" alt="โลโก้ Gradpassion">
+        <span>Gradpassion</span>
+      </a>
+      <nav class="nav" aria-label="ไปยังข้อเสนอ">
+        <a href="#offer-01">01 Workshop</a>
+        <a href="#offer-02">02 OS Bundle</a>
+        <a href="#offer-03">03 Learning</a>
+        <a href="#contact">ทัก LINE</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <img class="hero-logo" src="assets/gradpassion-logo.png" width="164" height="164" alt="โลโก้ Gradpassion Academic Coach">
+        <p class="kicker">Black Friday Special</p>
+        <h1>🎁 Gradpassion AI for Research Black Friday Special</h1>
+        <p class="subtitle">ของขวัญสำหรับการเรียนรู้ เพื่อให้งานวิจัยเดินหน้าอย่างเป็นระบบ</p>
+        <p class="date-pill">26–30 พฤศจิกายน 2569 เท่านั้น</p>
+        <div class="hero-actions">
+          <a class="btn btn-line" href="https://lin.ee/FBnjT2x" target="_blank" rel="noopener noreferrer">ทัก LINE OA Gradpassion</a>
+          <a class="btn btn-ghost" href="#offers">ดูข้อเสนอ 3 รูปแบบ</a>
+        </div>
+      </section>
+
+      <section class="intro" aria-label="แนะนำโปรโมชั่น">
+        <p>หลายคนใช้ AI ช่วยทำวิจัยอยู่แล้ว แต่อาจยังไม่แน่ใจว่าควรใช้ AI ตัวไหน ใช้ในขั้นตอนไหน หรือจะทำอย่างไรให้งานวิจัยแต่ละขั้นตอนเชื่อมโยงกัน โดยไม่ต้องกลับมาเริ่มต้นใหม่บ่อย ๆ</p>
+        <p>Black Friday ปีนี้ เราตั้งใจจัดข้อเสนอพิเศษ 3 รูปแบบ เพื่อให้ทุกท่านเลือกได้ตามความต้องการและเป้าหมายการทำวิจัยของตัวเองค่ะ</p>
+      </section>
+
+      <div id="offers" class="offers">
+        <article class="card offer offer-1" id="offer-01">
+          <h2>🚀 01 | AI for Research 2027 — Live Workshop</h2>
+          <p class="lead">Update AI for Research Productivity &amp; Workflow 2027</p>
+          <p class="body-copy">สำหรับนักวิจัยที่อยากเตรียมพร้อมรับการเปลี่ยนแปลงของ AI ในปี 2027 และอยากออกแบบวิธีทำงานวิจัยร่วมกับ AI ให้มีประสิทธิภาพมากขึ้น</p>
+          <p class="label">สิ่งที่จะได้เรียนรู้</p>
+          <ul class="learn">
+            <li>✓ เทคนิคการใช้ AI เพื่อเพิ่ม Research Productivity</li>
+            <li>✓ การออกแบบ AI Research Workflow ให้เหมาะกับงานของตัวเอง</li>
+            <li>✓ การใช้ Research OS ช่วยจัดระบบงานวิจัย</li>
+            <li>✓ Live Demo &amp; Hands-on Workshop</li>
+            <li>✓ การตรวจสอบหลักฐาน คุณภาพ และความต่อเนื่องของงานวิจัย</li>
+          </ul>
+          <ul class="facts">
+            <li>📅 วันอาทิตย์ที่ 24 มกราคม 2570</li>
+            <li>⏰ เวลา 09.00–16.00 น.</li>
+            <li>💻 อบรมสดผ่าน Zoom</li>
+          </ul>
+          <div class="price-block">
+            <p class="price">ราคา Black Friday เพียง 1,990 บาท (จาก <del>2,490</del> บาท)</p>
+          </div>
+          <ul class="gifts">
+            <li>🎁 ได้รับ Gradpassion Research OS ผู้ช่วยวิจัยอย่างเป็นระบบ มูลค่า 1,490 บาท</li>
+            <li>🎁 รับฟรีคอร์ส Rerun 1 คอร์ส มูลค่า 990 บาท สามารถเริ่มเรียนได้ทันที</li>
+          </ul>
+        </article>
+
+        <article class="card offer offer-2" id="offer-02">
+          <h2>💻 02 | Gradpassion OS Bundle Special</h2>
+          <p class="body-copy">สำหรับผู้ที่ใช้ AI อยู่แล้ว และต้องการระบบผู้ช่วยวิจัยที่ทำงานได้อย่างต่อเนื่อง เป็นขั้นตอน และตรวจสอบได้</p>
+          <p class="body-copy">Gradpassion OS คือชุด AI Instructions, Workflows, Skills และ Templates ที่ช่วยจัดกระบวนการทำวิจัยร่วมกับ AI ให้มีความต่อเนื่อง ตรวจสอบความสอดคล้อง และบันทึกบริบทเพื่อทำงานต่อได้</p>
+          <p class="label">เลือก OS ที่เหมาะกับงานวิจัยของคุณ</p>
+          <ul class="os-list">
+            <li>✓ Research OS — พัฒนาโครงการวิจัยอย่างเป็นระบบ</li>
+            <li>✓ Thesis OS — ทำวิทยานิพนธ์ตั้งแต่เริ่มต้นจนถึงเตรียมสอบ</li>
+            <li>✓ Literature Review OS — ทบทวนวรรณกรรมและสังเคราะห์หลักฐาน</li>
+            <li>✓ Statistics OS — วางแผน วิเคราะห์ และแปลผลสถิติ</li>
+            <li>✓ Manuscript OS — เตรียมบทความวิจัยเพื่อตีพิมพ์</li>
+            <li>✓ Qualitative Research OS — ระบบผู้ช่วยวิจัยเชิงคุณภาพ</li>
+          </ul>
+          <p class="label">ราคา Black Friday Special</p>
+          <ul class="price-table">
+            <li><span>• 1 OS</span><span>1,490 บาท</span></li>
+            <li><span>• 2 OS</span><span>2,690 บาท</span></li>
+            <li><span>• 3 OS</span><span>3,690 บาท</span></li>
+            <li><span>• 4 OS</span><span>4,490 บาท</span></li>
+          </ul>
+          <p>เลือก OS ให้เหมาะกับงานวิจัยของตัวเองได้เลยค่ะ</p>
+
+          <div class="picker">
+            <h3>ตัวช่วยเลือก OS และดูราคาตามตาราง</h3>
+            <p class="picker-help">เลือกได้ตามต้องการ ราคาที่แสดงตรงกับตารางด้านบนเท่านั้น หากเลือก 5 หรือ 6 OS จะแนะนำให้สอบถามทาง LINE OA</p>
+            <div class="os-options" id="os-options">
+              <label><input type="checkbox" name="os" value="research"> Research OS — พัฒนาโครงการวิจัยอย่างเป็นระบบ</label>
+              <label><input type="checkbox" name="os" value="thesis"> Thesis OS — ทำวิทยานิพนธ์ตั้งแต่เริ่มต้นจนถึงเตรียมสอบ</label>
+              <label><input type="checkbox" name="os" value="literature"> Literature Review OS — ทบทวนวรรณกรรมและสังเคราะห์หลักฐาน</label>
+              <label><input type="checkbox" name="os" value="statistics"> Statistics OS — วางแผน วิเคราะห์ และแปลผลสถิติ</label>
+              <label><input type="checkbox" name="os" value="manuscript"> Manuscript OS — เตรียมบทความวิจัยเพื่อตีพิมพ์</label>
+              <label><input type="checkbox" name="os" value="qualitative"> Qualitative Research OS — ระบบผู้ช่วยวิจัยเชิงคุณภาพ</label>
+            </div>
+            <p id="picker-result">เลือก OS เพื่อดูราคาตามตาราง</p>
+          </div>
+        </article>
+
+        <article class="card offer offer-3" id="offer-03">
+          <h2>📚 03 | Research Learning Special</h2>
+          <p class="body-copy">สำหรับผู้ที่ต้องการเพิ่มทักษะ เรียนรู้เทคนิค และฝึกใช้ AI ช่วยวิจัย</p>
+          <ul class="price-table">
+            <li><span>• 1 คอร์ส Rerun เพียง 790 บาท</span><span>จาก <del>990</del> บาท</span></li>
+            <li><span>• 2 คอร์ส Rerun เพียง 1,490 บาท</span><span>จาก <del>1,980</del> บาท</span></li>
+          </ul>
+          <ul class="course-list">
+            <li>[1] คอร์ส AI for Research Bootcamp</li>
+            <li>[2] คอร์ส AI for Literature Review อย่างเป็นระบบ</li>
+            <li>[3] คอร์ส จุด Passion งานวิจัย 5 บท ด้วย AI x Bot</li>
+            <li>[4] คอร์ส AI for Research 2026</li>
+            <li>[5] คอร์ส จุด Passion วิจัยครู อาจารย์ ด้วย AI x Bot</li>
+          </ul>
+        </article>
+      </div>
+
+      <section class="cta-panel" id="contact">
+        <h2>สนใจ Promotion Black friday</h2>
+        <p>ทัก LINE OA Gradpassion</p>
+        <p><a href="https://lin.ee/FBnjT2x" target="_blank" rel="noopener noreferrer">https://lin.ee/FBnjT2x</a> แล้วพิมพ์คำว่า <span class="keyword" id="keyword">Black friday</span> ได้เลยค่ะ</p>
+        <div class="cta-row">
+          <a class="btn btn-line" href="https://lin.ee/FBnjT2x" target="_blank" rel="noopener noreferrer">เปิด LINE OA Gradpassion</a>
+          <button type="button" class="btn btn-ghost" id="copy-keyword">คัดลอกคำว่า “Black friday”</button>
+        </div>
+        <p class="copy-msg" id="copy-msg" aria-live="polite"></p>
+        <a class="fb-link" href="https://www.facebook.com/share/p/1dFVo1JQ53/" target="_blank" rel="noopener noreferrer">ดูโพสต์ต้นทางบน Facebook</a>
+      </section>
+    </main>
+
+    <footer class="site">
+      <img src="assets/gradpassion-logo.png" width="44" height="44" alt="">
+      <p>Gradpassion · Academic Coach</p>
+    </footer>
+  </div>
+
+  <div class="sticky">
+    <a class="btn btn-line" href="https://lin.ee/FBnjT2x" target="_blank" rel="noopener noreferrer">ทัก LINE OA แล้วพิมพ์ “Black friday”</a>
+  </div>
+
+  <script>
+    (function () {
+      var PROMO_END = new Date('2026-11-30T23:59:59.999+07:00');
+      var ended = document.getElementById('ended');
+      if (Date.now() > PROMO_END.getTime()) {
+        ended.classList.add('show');
+        document.body.classList.add('promo-ended');
+      }
+
+      var PRICES = { 1: '1,490', 2: '2,690', 3: '3,690', 4: '4,490' };
+      var boxes = document.querySelectorAll('#os-options input[name="os"]');
+      var result = document.getElementById('picker-result');
+
+      function updatePicker() {
+        var n = 0;
+        for (var i = 0; i < boxes.length; i++) if (boxes[i].checked) n++;
+        if (n === 0) {
+          result.textContent = 'เลือก OS เพื่อดูราคาตามตาราง';
+        } else if (PRICES[n]) {
+          result.textContent = 'เลือก ' + n + ' OS — ' + PRICES[n] + ' บาท';
+        } else {
+          result.textContent = 'สอบถามทาง LINE OA';
+        }
+      }
+      for (var i = 0; i < boxes.length; i++) boxes[i].addEventListener('change', updatePicker);
+      updatePicker();
+
+      var KEYWORD = 'Black friday';
+      var copyBtn = document.getElementById('copy-keyword');
+      var copyMsg = document.getElementById('copy-msg');
+      function copied(ok) {
+        copyMsg.textContent = ok ? 'คัดลอก “Black friday” แล้ว' : 'คัดลอกไม่สำเร็จ ลองคัดลอกจากข้อความด้านบนได้ค่ะ';
+      }
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(KEYWORD).then(function () { copied(true); }).catch(function () { fallbackCopy(); });
+        } else {
+          fallbackCopy();
+        }
+      });
+      function fallbackCopy() {
+        var ta = document.createElement('textarea');
+        ta.value = KEYWORD;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        copied(ok);
+      }
+    })();
+  </script>
+</body>
+</html>
