@@ -245,6 +245,65 @@
     }
     .sticky .btn { min-height: 44px; }
     .copy-msg { font-size: .85rem; color: var(--yellow); min-height: 1.2em; margin: 6px 0 0; }
+
+    .paths { margin-top: -8px; }
+    .fit, .faq { margin: 28px 0 8px; }
+    .fit h2, .faq h2 { font-size: clamp(1.2rem, 3vw, 1.5rem); margin: 0 0 8px; }
+    fieldset.stages {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      margin: 0 0 12px;
+      padding: 12px 14px 8px;
+    }
+    fieldset.stages legend { font-family: Prompt, Sarabun, sans-serif; font-weight: 600; padding: 0 6px; }
+    fieldset.stages label {
+      display: flex; gap: 10px; align-items: flex-start;
+      padding: 8px 4px; cursor: pointer;
+    }
+    fieldset.stages input { margin-top: 6px; accent-color: var(--yellow); width: 18px; height: 18px; flex: none; }
+    #fit-result {
+      margin: 0; padding: 12px 14px; border-radius: 12px;
+      background: rgba(0, 40, 255, .22);
+      border: 1px solid rgba(253,255,80,.25);
+      font-family: Prompt, Sarabun, sans-serif;
+      font-weight: 600;
+    }
+    #fit-result a { font-weight: 600; }
+    .faq details {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin: 0 0 8px;
+    }
+    .faq summary { cursor: pointer; font-family: Prompt, Sarabun, sans-serif; font-weight: 600; }
+    .faq details p { margin: 8px 0 4px; }
+    body.promo-ended .price-block,
+    body.promo-ended .price-table {
+      outline: 1px dashed rgba(253, 255, 80, .55);
+      border-radius: 12px;
+    }
+    @media (max-width: 720px) {
+      header.top { flex-wrap: wrap; align-items: center; }
+      .nav {
+        flex: 1 1 100%;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 4px;
+      }
+      .nav a { flex: none; min-height: 44px; display: inline-flex; align-items: center; }
+      .hero { padding-top: 8px; }
+      .hero-logo { width: 72px; height: 72px; margin-bottom: 8px; }
+    }
+    @media (max-width: 720px) and (max-height: 700px) {
+      .hero-logo { display: none; }
+    }
+    @media (max-width: 400px) and (max-height: 600px) {
+      .kicker { margin-bottom: 2px; }
+      .subtitle { margin-bottom: 8px; }
+      .date-pill { margin-bottom: 8px; }
+    }
+
     @media (min-width: 860px) {
       .hero-logo { width: 164px; height: 164px; }
       .offers { grid-template-columns: 1fr; }
@@ -276,6 +335,7 @@
         <p class="kicker">Black Friday Special</p>
         <h1>🎁 Gradpassion AI for Research Black Friday Special</h1>
         <p class="subtitle">ของขวัญสำหรับการเรียนรู้ เพื่อให้งานวิจัยเดินหน้าอย่างเป็นระบบ</p>
+        <p class="subtitle paths">สามทางบนหน้านี้: เวิร์กช็อปสด, ชุด OS, หรือคอร์สเรียนย้อนหลัง</p>
         <p class="date-pill">26–30 พฤศจิกายน 2569 เท่านั้น</p>
         <div class="hero-actions">
           <a class="btn btn-line" href="https://lin.ee/FBnjT2x" target="_blank" rel="noopener noreferrer">ทัก LINE OA Gradpassion</a>
@@ -286,6 +346,35 @@
       <section class="intro" aria-label="แนะนำโปรโมชั่น">
         <p>หลายคนใช้ AI ช่วยทำวิจัยอยู่แล้ว แต่อาจยังไม่แน่ใจว่าควรใช้ AI ตัวไหน ใช้ในขั้นตอนไหน หรือจะทำอย่างไรให้งานวิจัยแต่ละขั้นตอนเชื่อมโยงกัน โดยไม่ต้องกลับมาเริ่มต้นใหม่บ่อย ๆ</p>
         <p>Black Friday ปีนี้ เราตั้งใจจัดข้อเสนอพิเศษ 3 รูปแบบ เพื่อให้ทุกท่านเลือกได้ตามความต้องการและเป้าหมายการทำวิจัยของตัวเองค่ะ</p>
+      </section>
+
+
+      <section class="fit card" id="fit" aria-labelledby="fit-heading">
+        <h2 id="fit-heading">ยังไม่แน่ใจว่าต้องซื้ออะไร</h2>
+        <p class="body-copy">เลือกสถานะงานได้หนึ่งข้อก่อน ระบบจะชี้ทางเดียว ทางที่สองจะขึ้นเฉพาะเมื่องานคนละขั้นและเป็นชุด OS คนละตัว</p>
+        <fieldset class="stages">
+          <legend>ตอนนี้งานอยู่ขั้นไหน</legend>
+          <label><input type="radio" name="stage" value="start"> ยังจัดระบบโครงการวิจัยทั้งเส้นทาง</label>
+          <label><input type="radio" name="stage" value="thesis"> ทำวิทยานิพนธ์ทั้งเล่มจนถึงเตรียมสอบ</label>
+          <label><input type="radio" name="stage" value="lit"> ทบทวนวรรณกรรมและสังเคราะห์หลักฐาน</label>
+          <label><input type="radio" name="stage" value="stats"> วางแผน วิเคราะห์ หรือแปลผลสถิติ</label>
+          <label><input type="radio" name="stage" value="manuscript"> เตรียมบทความวิจัยเพื่อตีพิมพ์</label>
+          <label><input type="radio" name="stage" value="qual"> วิจัยเชิงคุณภาพจากบทสัมภาษณ์หรือข้อความ</label>
+          <label><input type="radio" name="stage" value="learn"> อยากฝึกทักษะก่อน ยังไม่ต้องการชุด OS</label>
+          <label><input type="radio" name="stage" value="workshop"> อยากอัปเดตวิธีทำงานกับ AI ปี 2027 แบบอบรมสด</label>
+          <label><input type="radio" name="stage" value="none"> ยังไม่พร้อมซื้อ</label>
+        </fieldset>
+        <fieldset class="stages">
+          <legend>มีงานอีกขั้นที่คนละเรื่องหรือไม่</legend>
+          <label><input type="radio" name="stage2" value="" checked> ไม่มี</label>
+          <label><input type="radio" name="stage2" value="start"> โครงการวิจัยทั้งเส้นทาง</label>
+          <label><input type="radio" name="stage2" value="thesis"> วิทยานิพนธ์ทั้งเล่ม</label>
+          <label><input type="radio" name="stage2" value="lit"> ทบทวนวรรณกรรม</label>
+          <label><input type="radio" name="stage2" value="stats"> สถิติ</label>
+          <label><input type="radio" name="stage2" value="manuscript"> บทความเพื่อตีพิมพ์</label>
+          <label><input type="radio" name="stage2" value="qual"> วิจัยเชิงคุณภาพ</label>
+        </fieldset>
+        <p id="fit-result">เลือกสถานะงานเพื่อดูทางที่เหมาะ</p>
       </section>
 
       <div id="offers" class="offers">
@@ -369,10 +458,35 @@
         </article>
       </div>
 
+
+      <section class="faq" id="faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">คำถามจากข้อมูลบนหน้านี้</h2>
+        <details>
+          <summary>โปรโมชั่นถึงเมื่อไร</summary>
+          <p>ตามหน้านี้คือ 26–30 พฤศจิกายน 2569 ถึง 23:59 น. เวลาประเทศไทย</p>
+        </details>
+        <details>
+          <summary>สมัครหรือสั่งซื้ออย่างไร</summary>
+          <p>ทัก LINE OA Gradpassion แล้วพิมพ์คำว่า Black friday ระหว่างที่โปรโมชั่นยังไม่สิ้นสุด</p>
+        </details>
+        <details>
+          <summary>อยากได้ 5 หรือ 6 OS ทำอย่างไร</summary>
+          <p>ตารางราคาบนหน้านี้มีถึง 4 OS ถ้าเลือก 5 หรือ 6 OS ให้สอบถามทาง LINE OA</p>
+        </details>
+        <details>
+          <summary>เวิร์กช็อปจัดเมื่อไร และได้อะไรเพิ่ม</summary>
+          <p>วันอาทิตย์ที่ 24 มกราคม 2570 เวลา 09.00–16.00 น. อบรมสดผ่าน Zoom ราคาบนหน้านี้คือ 1,990 บาท จาก 2,490 บาท พร้อม Research OS และคอร์ส Rerun 1 คอร์สตามที่เขียนในข้อเสนอ 01</p>
+        </details>
+        <details>
+          <summary>ยังไม่ต้องซื้อได้ไหม</summary>
+          <p>ได้ ใช้ตัวช่วยด้านบนเพื่ออ่านทางที่เหมาะ หรืออ่านสามข้อเสนอได้โดยไม่ต้องชำระเงิน หน้านี้ไม่มีลิงก์ของแจกแยกต่างหาก</p>
+        </details>
+      </section>
+
       <section class="cta-panel" id="contact">
         <h2>สนใจ Promotion Black friday</h2>
         <p>ทัก LINE OA Gradpassion</p>
-        <p><a href="https://lin.ee/FBnjT2x" target="_blank" rel="noopener noreferrer">https://lin.ee/FBnjT2x</a> แล้วพิมพ์คำว่า <span class="keyword" id="keyword">Black friday</span> ได้เลยค่ะ</p>
+        <p id="contact-instruction"><a href="https://lin.ee/FBnjT2x" target="_blank" rel="noopener noreferrer">https://lin.ee/FBnjT2x</a> แล้วพิมพ์คำว่า <span class="keyword" id="keyword">Black friday</span> ได้เลยค่ะ</p>
         <div class="cta-row">
           <a class="btn btn-line" href="https://lin.ee/FBnjT2x" target="_blank" rel="noopener noreferrer">เปิด LINE OA Gradpassion</a>
           <button type="button" class="btn btn-ghost" id="copy-keyword">คัดลอกคำว่า “Black friday”</button>
@@ -399,6 +513,20 @@
       if (Date.now() > PROMO_END.getTime()) {
         ended.classList.add('show');
         document.body.classList.add('promo-ended');
+        ended.textContent = 'โปรโมชั่นสิ้นสุดแล้ว ราคาและคำว่า Black friday ด้านล่างไม่ใช่ข้อเสนอปัจจุบัน';
+        var pill = document.querySelector('.date-pill');
+        if (pill) pill.textContent = 'โปรโมชั่นสิ้นสุดแล้ว';
+        var lineBtns = document.querySelectorAll('a.btn-line');
+        for (var b = 0; b < lineBtns.length; b++) lineBtns[b].textContent = 'สอบถามรอบปัจจุบันทาง LINE OA';
+        var copyBtnEl = document.getElementById('copy-keyword');
+        if (copyBtnEl) copyBtnEl.hidden = true;
+        var instruction = document.getElementById('contact-instruction');
+        if (instruction) instruction.textContent = 'ช่วง Black Friday ตามหน้านี้สิ้นสุดแล้ว หากต้องการรอบปัจจุบัน ทัก LINE OA ได้ค่ะ';
+        var livePrice = document.querySelector('.price');
+        if (livePrice && livePrice.dataset.ended !== '1') {
+          livePrice.dataset.ended = '1';
+          livePrice.insertBefore(document.createTextNode('สิ้นสุดแล้ว — '), livePrice.firstChild);
+        }
       }
 
       var PRICES = { 1: '1,490', 2: '2,690', 3: '3,690', 4: '4,490' };
@@ -418,6 +546,62 @@
       }
       for (var i = 0; i < boxes.length; i++) boxes[i].addEventListener('change', updatePicker);
       updatePicker();
+
+      var FIT = {
+        start: 'Research OS',
+        thesis: 'Thesis OS',
+        lit: 'Literature Review OS',
+        stats: 'Statistics OS',
+        manuscript: 'Manuscript OS',
+        qual: 'Qualitative Research OS'
+      };
+      var fitResult = document.getElementById('fit-result');
+      function selected(name) {
+        var el = document.querySelector('input[name="' + name + '"]:checked');
+        return el ? el.value : '';
+      }
+      function renderFit() {
+        var a = selected('stage');
+        var b = selected('stage2');
+        fitResult.textContent = '';
+        if (!a) {
+          fitResult.textContent = 'เลือกสถานะงานเพื่อดูทางที่เหมาะ';
+          return;
+        }
+        if (a === 'none') {
+          fitResult.textContent = 'ยังไม่ต้องซื้อ อ่านสามทางด้านล่างได้บนหน้านี้';
+          return;
+        }
+        if (a === 'learn') {
+          fitResult.appendChild(document.createTextNode('เหมาะกับคอร์สเรียนย้อนหลัง ไม่จำเป็นต้องซื้อ OS '));
+          var link = document.createElement('a');
+          link.href = '#offer-03';
+          link.textContent = 'ดูข้อเสนอ 03';
+          fitResult.appendChild(link);
+          return;
+        }
+        if (a === 'workshop') {
+          fitResult.appendChild(document.createTextNode('เหมาะกับเวิร์กช็อปสด วันอาทิตย์ที่ 24 มกราคม 2570 เวลา 09.00–16.00 น. ผ่าน Zoom '));
+          var linkW = document.createElement('a');
+          linkW.href = '#offer-01';
+          linkW.textContent = 'ดูข้อเสนอ 01';
+          fitResult.appendChild(linkW);
+          return;
+        }
+        var second = (b && b !== a) ? FIT[b] : '';
+        if (second) {
+          fitResult.appendChild(document.createTextNode('เหมาะกับสองชุดเพราะคนละงาน: ' + FIT[a] + ' และ ' + second + ' ราคา 2 OS ตามตารางคือ 2,690 บาท '));
+        } else {
+          fitResult.appendChild(document.createTextNode('เหมาะกับชุดเดียว: ' + FIT[a] + ' '));
+        }
+        var linkOs = document.createElement('a');
+        linkOs.href = '#offer-02';
+        linkOs.textContent = 'ดูข้อเสนอ 02';
+        fitResult.appendChild(linkOs);
+      }
+      var stageInputs = document.querySelectorAll('input[name="stage"], input[name="stage2"]');
+      for (var s = 0; s < stageInputs.length; s++) stageInputs[s].addEventListener('change', renderFit);
+      renderFit();
 
       var KEYWORD = 'Black friday';
       var copyBtn = document.getElementById('copy-keyword');
